@@ -1,0 +1,35 @@
+{
+  "name": "advanced-mern-auth",
+  "version": "1.0.0",
+  "description": "A production-grade authentication system built with the MERN stack. This project focuses on security, scalability, and real-world auth flows used in modern applications.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishuvd1122/Advanced-MERN-Auth.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/vishuvd1122/Advanced-MERN-Auth/issues"
+  },
+  "homepage": "https://github.com/vishuvd1122/Advanced-MERN-Auth#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mailtrap": "^4.3.2",
+    "mongoose": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
